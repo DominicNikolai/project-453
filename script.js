@@ -13,6 +13,7 @@ class Symbol {
     this.text = '';
     this.canvasHeight = canvasHeight;
   }
+  
   draw(context) {
     this.text = this.characters.charAt(
       Math.floor(Math.random() * this.characters.length)
@@ -36,6 +37,7 @@ class Effect {
     this.symbols = [];
     this.#initialize();
   }
+
   #initialize() {
     for (let i = 0; i < this.columns; i++) {
       this.symbols[i] = new Symbol(i, 0, this.fontSize, this.canvasHeight);

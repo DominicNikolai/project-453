@@ -50,7 +50,6 @@ function animate() {
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   ctx.font = effect.fontSize + 'px monospace';
   ctx.fillStyle = '#0aff0a';
-
   effect.symbols.forEach(symbol => symbol.draw(ctx));
   requestAnimationFrame(animate);
 }
